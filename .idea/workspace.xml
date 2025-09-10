@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="33b2369b-1f80-4654-a8bf-5fefa22dee68" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.edit.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ActiviteAdapterAndCompose.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite01/AdaptadorTomada.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite01/SecadorAmericano.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite01/TomadaBrasileira.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite02/ImpressoraAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite02/ImpressoraAntiga.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite02/ImpressoraFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite02/NovaImpressora.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite03/AdaptadorChip.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite03/AdaptadorTarja.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite03/LeitorCartao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite03/LeitorCartaoAntigo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteAdapter/Activite03/LeitorCartaoChip.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteComposite/Activite04/Arquivo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteComposite/Activite04/ItemSistema.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ActiviteComposite/Activite04/Pasta.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="32W3nJfBE9N9OiJHspiAU7rXdGj" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Users/capaes/IdeaProjects/ActiviteAdapterAndCompose/src/Main.java"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="33b2369b-1f80-4654-a8bf-5fefa22dee68" name="Changes" comment="" />
+      <created>1757522668880</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757522668880</updated>
+    </task>
+    <servers />
+  </component>
+</project>
